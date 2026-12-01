@@ -31,3 +31,29 @@
 // OutputCopy
 // NO
 
+#include <iostream>
+#include <string>
+#include <algorithm>
+using namespace std;
+int main(){
+    string s;
+    cin >> s;
+
+    bool ouda = false;
+
+    for(int i = 0; i < s.length() ; i++){
+        if(s[i] == 'O' && s[i+1] == 'u' &&
+             s[i+2] == 'd' && s[i+3] == 'a'){
+                ouda = true;
+                break;
+            }
+    }
+
+    if(ouda == true){
+        cout <<"YES";
+    }
+    else{
+        cout <<"NO";
+    }
+
+}
